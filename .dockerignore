@@ -1,0 +1,10 @@
+node_modules
+.venv
+.next
+.git
+screens
+*.log
+.env
+.env.*
+npm-debug.log*
+.DS_Store

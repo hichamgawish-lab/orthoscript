@@ -1,0 +1,15 @@
+services:
+  orthoscript:
+    build: .
+    ports:
+      - "${PORT:-3001}:3001"
+    environment:
+      - PORT=3001
+      - PYTHON_BIN=/app/.venv/bin/python
+      - MPLBACKEND=Agg
+    volumes:
+      - orthoscript-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  orthoscript-data:

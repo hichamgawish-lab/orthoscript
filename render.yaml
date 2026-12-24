@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: orthoscript
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: PORT
+        value: "3001"
+      - key: PYTHON_BIN
+        value: /app/.venv/bin/python
+      - key: MPLBACKEND
+        value: Agg
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+    disk:
+      name: orthoscript-data
+      mountPath: /app/data
+      sizeGB: 1
